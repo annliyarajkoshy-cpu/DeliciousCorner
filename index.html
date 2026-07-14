@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeliciousCorner</title>
+     <!-- stylesheet -->
+     <link rel="stylesheet" href="./style.css">
+     <!-- favicon -->
+     <link rel="icon" type="image/png" href="https://www.vhv.rs/dpng/d/64-643418_restaurant-icon-png-transparent-png.png">
+     <!-- bootstrap -->
+     <!-- css -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <!-- js -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <!-- AOS-->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+     <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+     <!-- fontawesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.2.0/css/all.min.css" integrity="sha512-F/yRpRY8sctKzP7exU5PLGejwg/QtjDX6CIy/41nApe7JqdZgCcCzJTNq9Rcp/XwbeeTGillGevBakruY15pxA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- tailwind css -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <nav class="bg-red-700 fixed top-0 left-0 w-full shadow-lg z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+
+        <div class="flex items-center gap-3">
+            <img src="https://media.istockphoto.com/id/1141797008/vector/table-knife-and-fork-vector.jpg?s=612x612&w=0&k=20&c=ZMscIoKfUiQevWFrxxwnhwZ-MvElVU8XFvmzSfZzolk="
+            class="h-10 w-10 rounded-full">
+
+            <h1 class="text-3xl text-white font-bold">
+                DeliciousCorner
+            </h1>
+        </div>
+
+        <ul class="flex gap-8 text-white text-lg font-medium">
+            <li><a class=text-white>Home</a></li>
+            <li><a  class="text-white">Menu</a></li>
+            <li><a  class="text-white">Bookings</a></li>
+            
+            <li><a class="text-white">Contact</a></li>
+        </ul>
+
+       
+
+    </div>
+</nav>
+
+<section id="home">
+
+    <video
+        autoplay
+        muted
+        loop
+        class="w-full h-screen object-cover">
+
+        <source src="./11623-231571937_medium.mp4" type="video/mp4">
+
+    </video>
+    </section>
+
+    <section id="menu" class="bg-white py-20">
+
+    <h2 class="text-4xl font-bold text-center text-red-700 mb-12">
+        Menu
+    </h2>
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 px-8">
+
+        <!-- Card 1 -->
+        <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcC4smyptgJjzUe6vDLmTDIDSFc_AH5PxakGCCqha56Q&s=10"
+                class="w-full h-56 object-cover">
+
+            <div class="p-5">
+                <h3 class="text-2xl font-bold">Biriyani</h3>
+                <p class="text-gray-600 mt-2">
+                    Flavourful Combo!
+                </p>
+                
+
+                <div class="flex justify-between items-center mt-5">
+                    <span class="text-red-700 text-xl font-bold">₹299</span>
+
+                    <button class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">
+                        Order
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHRrMzTWoMSWLSoFQE7iFsIpWlDFRZ6OeUbB3EV4dZF9pKxBHcI-mVqb8I&s=10"
+                class="w-full h-56 object-cover">
+
+            <div class="p-5">
+                <h3 class="text-2xl font-bold">Grilled Chicken</h3>
+                <p class="text-gray-600 mt-2">
+                    Mustard Barbeque sauce with juicy chicken
+                </p>
+
+                <div class="flex justify-between items-center mt-5">
+                    <span class="text-red-700 text-xl font-bold">₹299</span>
+
+                    <button class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">
+                        Order
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/London_broil.jpg"
+                class="w-full h-56 object-cover">
+
+            <div class="p-5">
+                <h3 class="text-2xl font-bold">Beef Steak</h3>
+                <p class="text-gray-600 mt-2">
+                    Fresh mozzarella, tomatoes and basil.
+                </p>
+
+                <div class="flex justify-between items-center mt-5">
+                    <span class="text-red-700 text-xl font-bold">₹299</span>
+
+                    <button class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">
+                        Order
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8TIr4eGV1_tdVXtW7FYiNP60TKFVDqsqSszryeZhLboTY78OmmyzYMsnM&s=10"
+                class="w-full h-56 object-cover">
+
+            <div class="p-5">
+                <h3 class="text-2xl font-bold">Spaghetti Bolognese</h3>
+                <p class="text-gray-600 mt-2">
+                   Long spicy creamy just you like it.
+                </p>
+
+                <div class="flex justify-between items-center mt-5">
+                    <span class="text-red-700 text-xl font-bold">₹299</span>
+
+                    <button class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">
+                        Order
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://bellyfull.net/wp-content/uploads/2021/02/Chicken-Alfredo-blog-3.jpg"
+                class="w-full h-56 object-cover">
+
+            <div class="p-5">
+                <h3 class="text-2xl font-bold">Chicken Alfredo</h3>
+                <p class="text-gray-600 mt-2">
+                    Cheesy mix that melts your mouth!
+                </p>
+
+                <div class="flex justify-between items-center mt-5">
+                    <span class="text-red-700 text-xl font-bold">₹299</span>
+
+                    <button class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">
+                        Order
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        
+  
+        <div class="bg-gray-100 rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ms4FyCuwywrEGUlqbC_1WC0QzyN8CxBa-qDXt4xNSw&s=10"
+                class="w-full h-56 object-cover">
+
+            <div class="p-5">
+                <h3 class="text-2xl font-bold">Creamy Pasta</h3>
+                <p class="text-gray-600 mt-2">
+                    Delicious creamy pasta with herbs and cheese.
+                </p>
+
+                <div class="flex justify-between items-center mt-5">
+                    <span class="text-red-700 text-xl font-bold">₹349</span>
+
+                    <button class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">
+                        Order
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+    <!-- From Uiverse.io by alexruix --> 
+<div class="form-box">
+<form class="form">
+    <span class="title">Book Your Table Now</span>
+    <span class="subtitle">Create a free account with your email.</span>
+    <div class="form-container">
+      <input type="text" class="input" placeholder="Full Name">
+			<input type="email" class="input" placeholder="Email">
+			<input type="number" class="input" placeholder="Phone Number">
+    </div>
+    <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Confirm
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Booking Confirmed</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Your booking is confirmed. For cancellations contact the restaurant number before 2 hours of the slot taken.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+       
+      </div>
+    </div>
+  </div>
+</div>
+</form>
+</div>
+
+</section>
+
+
+<!-- From Uiverse.io by ahmedyasserdev --> 
+<div
+  class="max-w-xs overflow-hidden bg-white border border-gray-200 rounded-xl shadow-md transform transition-all duration-500 hover:shadow-lg hover:scale-105 relative group ml-10"
+>
+  <div
+    class="absolute inset-0 bg-gradient-to-br from-gray-100 to-white opacity-0 transition-opacity duration-500 group-hover:opacity-30 blur-md"
+  ></div>
+  <div class="p-6 relative z-10">
+    <p class="text-xl font-semibold text-gray-800">Classic Blue Jeans</p>
+    <p class="mt-2 text-gray-600">
+      Our classic blue jeans are a timeless addition to your wardrobe. Crafted
+      from premium denim, they offer both style and comfort. Perfect for any
+      casual occasion.
+    </p>
+    <div class="flex items-center mt-10 text-gray-600">
+      <svg
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+        class="w-6 h-6 fill-current text-yellow-500"
+      >
+        <path d="M0 0h24v24H0z" fill="none"></path>
+        <path
+          d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+        ></path>
+      </svg>
+      <span class="ml-2">4.8 (24 reviews)</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- footer -->
+ <footer class="bg-red-700 text-center text-lg-start">
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-body" href="https://delicioscorner.com/">MDBootstrap.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+
+
+
+
+
+</body>
+</html>
